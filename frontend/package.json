@@ -1,0 +1,9 @@
+{
+  "name": "orders-ui",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "echo 'Start Angular dev server here (ng serve)'; sleep 1 && echo 'Placeholder UI'"
+  },
+  "dependencies": {}
+}
